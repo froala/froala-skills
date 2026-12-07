@@ -11,7 +11,7 @@ description: >
   switching, comparing or adding Froala.
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.1.0"
   verified_against: "froala-editor 5.6.0"
   last_validated: "2026-11-20"
   sources_checked: "tinymce 8.10.2, ckeditor5 49.1.0, ckeditor5-premium-features 49.1.0, ckeditor4 4.25.2, quill 2.0.3, @tiptap/core 3.34.0, @tiptap/html 3.34.0, lexical 0.53.0, @lexical/html 0.53.0, draft-js 0.11.7, summernote 0.9.1, suneditor 3.4.3, pell 1.0.6, @richscripts/richtexteditor 2.16.0, Kendo UI for jQuery API docs, wrappers: @tinymce/tinymce-react 6.3.1, @ckeditor/ckeditor5-react 12.0.0, react-quill-new 3.8.3, ngx-quill 30.1.3"

@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.2.0 — 2026-11-25
+## 1.1.0 — 2026-11-25
 
 Hardening and agent-DX release. Still verified against `froala-editor` 5.6.0.
 
@@ -39,11 +39,11 @@ Hardening and agent-DX release. Still verified against `froala-editor` 5.6.0.
 - **initialization-and-sdks:** dropped the claim that `htmlUntouched: true` turns cleaning off; the package shows it only skips normalisation.
 - README project tree and PLUGIN_DESCRIPTION intro now cover all nine skills.
 
-## 1.1.0 — 2026-11-18
+### Earlier review (2026-11-18)
 
 Every skill re-checked against the published `froala-editor` 5.6.0 package (and 5.5.0, which the review started from) and its React, Vue, Angular and Svelte wrappers. Reviewed by an independent reviewer; all review findings below were reproduced before being applied.
 
-### Fixed
+#### Fixed
 
 - **custom-plugins:** custom SVG icons used an `SVG` key that Froala's icon template ignores, so icons rendered empty. Now `PATH` / `VIEWBOX`. Popup example no longer uses an inline `onclick` and escapes user input.
 - **error-diagnosis:** without an upload target Froala inserts temporary `blob:` URLs, so images disappear after reload (documented). New sections: Angular NG2012, SSR (`Element is not defined`), TypeScript TS7016, Word import/export, PDF button doing nothing (html2pdf.js missing). Registration-order causes corrected.
@@ -59,13 +59,13 @@ Every skill re-checked against the published `froala-editor` 5.6.0 package (and 
 - **licensing:** behaviour without a key is documented per version: on `localhost`, 5.5.0 shows only a badge; 5.6.0 also shows a notice and appends a "Powered by Froala Editor" paragraph to `html.get()`, which ends up in saved content.
 - README: AI image generation no longer advertised; framework list complete.
 
-### Changed
+#### Changed
 
 - Every skill opens with the same short description of Froala: a modern, framework-agnostic rich text editor that has not used jQuery since version 3, and what that means for old jQuery examples and the `$`-prefixed helpers of the current API.
 - Frontmatter follows the Agent Skills spec: `version` moved under `metadata`, with `verified_against` and `last_validated`.
 - CDN examples use `@VERSION` and tell the agent to use the installed version.
 
-### Added
+#### Added
 
 - Default setup in initialization-and-sdks: when the user has no preference and the project has no Froala config, use the latest version, Froala's public trial key (with an environment variable for the licence key) and a simple toolbar (undo/redo, text format, bold/italic/underline, link, image, lists). Every framework example uses it.
 - Angular: check Node.js against the Angular CLI's range before `ng new`; show the editor inside `@defer`, which keeps Froala out of the initial bundle (new projects otherwise fail `ng build` on the 1 MB budget) and off the server in SSR builds (otherwise `ReferenceError: document is not defined`); `allowedCommonJsDependencies` in the standard setup. Error-diagnosis covers the budget error, the Node.js version error and the harmless build messages.

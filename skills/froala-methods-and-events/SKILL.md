@@ -12,7 +12,7 @@ description: >
   (froala-custom-plugins) or upload wiring (froala-uploads-and-storage, froala-filestack-integration).
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.1.0"
   verified_against: "froala-editor 5.6.0"
   last_validated: "2026-11-25"
 ---

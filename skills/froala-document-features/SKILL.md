@@ -11,7 +11,7 @@ description: >
   NOT for AI features (froala-ai-assist).
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.1.0"
   verified_against: "froala-editor 5.6.0"
   last_validated: "2026-11-20"
 ---

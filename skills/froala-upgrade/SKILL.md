@@ -13,7 +13,7 @@ description: >
   to an upgrade.
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.1.0"
   verified_against: "froala-editor 5.6.0"
   last_validated: "2026-11-25"
   sources_checked: "froala-editor 2.9.8, 3.2.7, 4.0.0, 4.5.2, 4.6.0, 4.6.2, 4.7.0, 4.7.1, 5.0.0-5.6.0 (npm packages); react/vue/angular-froala-wysiwyg 2.9.8, 3.2.7, 4.0.19, 4.1.0, 5.6.0; svelte-froala-wysiwyg 5.6.0; Froala migration guides and changelog"
