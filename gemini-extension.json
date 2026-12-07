@@ -1,6 +1,5 @@
-
 {
   "name": "froala-skills",
-  "version": "1.0.0",
-  "description": "Agent Skills for integrating, configuring, customizing, and troubleshooting Froala WYSIWYG HTML Editor in web applications."
+  "version": "1.1.0",
+  "description": "Agent Skills for Froala WYSIWYG Editor: setup for every major framework, events and API, custom plugins, AI Assist, Word/Markdown/Track Changes/collaboration, Filestack uploads, error diagnosis, migration from other rich-text editors, and upgrades between Froala versions."
 }
